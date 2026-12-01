@@ -1,6 +1,3 @@
-## README.md
-
-```markdown
 # RAG Pipeline：混合检索 + 知识图谱 + 重排序 + 联网补充
 
 一个轻量级 RAG（检索增强生成）流程实现，支持：
